@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# GESTASSP
+Aplicativo em desenvolvimento para gerenciamento de propostas e convênios (ASSP – Assessoria e Planejamento).
 
-# Run and deploy your AI Studio app
+## ✨ Principais funcionalidades
+- Cadastro e acompanhamento de propostas/convênios
+- Alertas e organização de informações
+- Integrações e utilitários para rotina administrativa (em evolução)
 
-This contains everything you need to run your app locally.
+## 🧰 Tecnologias
+- React + TypeScript
+- Vite
+- Node/Express (backend)
+- Supabase
+- Outras libs: xlsx, pdf-parse, etc.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1fp5qHJJuIiuy8CLuwteAck0h6a8bE7EK
+## ▶️ Como rodar localmente
+Pré-requisitos: Node.js (LTS)
 
-## Run Locally
+1) Instale as dependências
+npm install
 
-**Prerequisites:**  Node.js
+2) Crie um arquivo .env.local (não sobe pro GitHub)
+Exemplo:
+GEMINI_API_KEY=...
+SUPABASE_URL=...
+SUPABASE_ANON_KEY=...
 
+3) Rode o projeto (frontend + backend)
+npm run start
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📌 Scripts úteis
+- npm run dev (somente frontend)
+- npm run backend (somente backend)
+- npm run build (build)
